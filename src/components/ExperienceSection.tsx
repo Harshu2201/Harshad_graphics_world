@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Film, Megaphone, Target, Bot } from "lucide-react";
+import { Film, Megaphone, Target, Bot, PenTool, BarChart3, Clapperboard, Video, Share2 } from "lucide-react";
 
 const experiences = [
   {
@@ -33,6 +33,46 @@ const experiences = [
     period: "2023 — Present",
     desc: "Managing accounts, catalogs, pixels & conversions API inside Meta Business Suite for scaled brand operations.",
     tags: ["Meta Suite", "Pixel", "CAPI", "Catalogs"],
+  },
+  {
+    icon: PenTool,
+    role: "Graphic Designer",
+    org: "EIC Club",
+    period: "Experience",
+    desc: "Creating visual graphics and design assets for EIC Club communications.",
+    tags: ["Graphic Design", "Creative Assets", "Visual Communication"],
+  },
+  {
+    icon: BarChart3,
+    role: "Digital Marketing Executive",
+    org: "Practical Edu Skills",
+    period: "Experience",
+    desc: "Supporting digital marketing and promotional content for Practical Edu Skills.",
+    tags: ["Digital Marketing", "Campaigns", "Content"],
+  },
+  {
+    icon: Clapperboard,
+    role: "AI Video Editor & B-roll Generator",
+    org: "Gogember",
+    period: "Freelance",
+    desc: "Editing AI-powered videos and generating B-roll footage for freelance projects.",
+    tags: ["AI Video Editing", "B-roll", "Freelance"],
+  },
+  {
+    icon: Video,
+    role: "AI Video Editor",
+    org: "CAFFEINATEYES",
+    period: "Experience",
+    desc: "Editing AI video content for CAFFEINATEYES.",
+    tags: ["AI Video", "Video Editing", "Creative Production"],
+  },
+  {
+    icon: Share2,
+    role: "Social Media Management",
+    org: "Xplorevo · Xplorevo Tech Network · E-Cell MESWCOE · AI with Harshuuu · Veripeers",
+    period: "Managed brands",
+    desc: "Managing social media content and presence across these brands and communities.",
+    tags: ["Social Media", "Content Management", "Brand Accounts"],
   },
 ];
 

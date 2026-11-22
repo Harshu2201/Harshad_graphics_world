@@ -1,5 +1,6 @@
 # Roadmap
 
+- [x] Add the user's design, digital marketing, AI video, and social media experience to the portfolio.
 - [x] Apply a professional, engaging typography system.
 - [x] Replace visible owner name with “Mr. Harshad Harishchandra Pakhale”.
 - [x] Make AI videos visible and load promptly, including deployed media (all films & client reels bundled under public/, SPA fallback added for Netlify-style static hosts).
