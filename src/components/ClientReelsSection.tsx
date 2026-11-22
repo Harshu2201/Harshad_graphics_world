@@ -65,6 +65,14 @@ export const clientReels: Film[] = [
     src: "/client-reels/client-reel-7.mp4",
     poster: "/client-reels/client-reel-7.jpg",
   },
+  {
+    id: "client-reel-8",
+    title: "Client UGC Reel 08",
+    category: "UGC Reel",
+    description: "Creator-led UGC video with on-screen captions.",
+    src: "/client-reels/client-reel-8.mp4",
+    poster: "/client-reels/client-reel-8.jpg",
+  },
 ];
 
 const ClientReelsSection = () => {
