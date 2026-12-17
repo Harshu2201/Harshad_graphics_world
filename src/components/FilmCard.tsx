@@ -76,7 +76,7 @@ const FilmCard = ({ film, onOpen, autoPlayWhenVisible = false }: FilmCardProps) 
           loop
           playsInline
           preload="metadata"
-          className="size-full object-cover"
+          className="size-full object-contain"
           onPlay={() => {
             setPlaying(true);
             trackVideoPlay(film.title, film.category);

@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Add all seven new client reels with optimised videos and thumbnails, preserving portrait and widescreen framing.
+- [x] Verify their public visibility, playback controls, mobile layout, and deployment-safe files.
 - [x] Add all five AI Vidya client reels with optimized videos and thumbnails.
 - [x] Check the new reels on desktop/mobile and verify bundled media for deployment.
 - [x] Add the user's design, digital marketing, AI video, and social media experience to the portfolio.
