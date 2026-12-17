@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Add all five AI Vidya client reels with optimized videos and thumbnails.
+- [x] Check the new reels on desktop/mobile and verify bundled media for deployment.
 - [x] Add the user's design, digital marketing, AI video, and social media experience to the portfolio.
 - [x] Apply a professional, engaging typography system.
 - [x] Replace visible owner name with “Mr. Harshad Harishchandra Pakhale”.

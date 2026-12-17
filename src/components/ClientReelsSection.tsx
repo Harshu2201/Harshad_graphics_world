@@ -73,6 +73,46 @@ export const clientReels: Film[] = [
     src: "/client-reels/client-reel-8.mp4",
     poster: "/client-reels/client-reel-8.jpg",
   },
+  {
+    id: "client-reel-9",
+    title: "AI Vidya — CXOs",
+    category: "Brand Reel",
+    description: "AI Vidya client reel for CXOs.",
+    src: "/client-reels/client-reel-9.mp4",
+    poster: "/client-reels/client-reel-9.jpg",
+  },
+  {
+    id: "client-reel-10",
+    title: "AI Vidya — Reel 50",
+    category: "Brand Reel",
+    description: "AI Vidya client reel, edition 50.",
+    src: "/client-reels/client-reel-10.mp4",
+    poster: "/client-reels/client-reel-10.jpg",
+  },
+  {
+    id: "client-reel-11",
+    title: "AI Vidya — Students",
+    category: "Brand Reel",
+    description: "AI Vidya client reel for students.",
+    src: "/client-reels/client-reel-11.mp4",
+    poster: "/client-reels/client-reel-11.jpg",
+  },
+  {
+    id: "client-reel-12",
+    title: "AI Vidya — Upskilling",
+    category: "Brand Reel",
+    description: "AI Vidya client reel focused on upskilling.",
+    src: "/client-reels/client-reel-12.mp4",
+    poster: "/client-reels/client-reel-12.jpg",
+  },
+  {
+    id: "client-reel-13",
+    title: "AI Vidya — CXOs Final",
+    category: "Brand Reel",
+    description: "AI Vidya CXOs reel, final version.",
+    src: "/client-reels/client-reel-13.mp4",
+    poster: "/client-reels/client-reel-13.jpg",
+  },
 ];
 
 const ClientReelsSection = () => {
