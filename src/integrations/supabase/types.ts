@@ -26,6 +26,7 @@ export type Database = {
           preferred_date: string | null
           service: string
         }
+        ComputedFields: never
         Insert: {
           budget?: string | null
           created_at?: string
@@ -59,6 +60,7 @@ export type Database = {
           source: string
           want_ugc: boolean
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -90,6 +92,7 @@ export type Database = {
           thumbnail_url: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           caption?: string | null
           created_at?: string
