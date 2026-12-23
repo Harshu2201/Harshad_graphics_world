@@ -6,6 +6,7 @@ import ServicesSection from "@/components/ServicesSection";
 import AIVideoSection from "@/components/AIVideoSection";
 import ClientReelsSection from "@/components/ClientReelsSection";
 import PortfolioSection from "@/components/PortfolioSection";
+import BrandsSection from "@/components/BrandsSection";
 import ProjectsSection from "@/components/ProjectsSection";
 import ExperienceSection from "@/components/ExperienceSection";
 import WhyMeSection from "@/components/WhyMeSection";
@@ -35,6 +36,7 @@ const Index = () => {
         <AIVideoSection />
         <ClientReelsSection />
         <PortfolioSection />
+        <BrandsSection />
         <ProjectsSection />
         <ExperienceSection />
         <WhyMeSection />
