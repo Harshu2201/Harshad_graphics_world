@@ -33,6 +33,8 @@
     --glass-bg: 0 0% 100% / 0.05;
     --glass-border: 0 0% 100% / 0.1;
     --glass-shadow: 250 100% 65% / 0.15;
+    --brand-logo-panel: 222 24% 12%;
+    --brand-logo-panel-foreground: 0 0% 98%;
   }
 }
 
